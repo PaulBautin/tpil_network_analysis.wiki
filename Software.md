@@ -18,8 +18,6 @@ To list all environments type: `conda info --envs`
 To activate conda env in shell script use command:
 
 `source /home/pabaua/miniconda3/etc/profile.d/conda.sh
-
-conda init bash
-
-conda activate env_scil`
+ conda init bash
+ conda activate env_scil`
 
