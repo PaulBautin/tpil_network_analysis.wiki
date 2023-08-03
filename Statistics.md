@@ -1,3 +1,4 @@
+# A guide of the statistics done in the lab
 
 #Intro to stats in Neuroimagery
 
