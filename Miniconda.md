@@ -1,4 +1,4 @@
-# Miniconda
+
 Download latest miniconda linux installer from [website](https://docs.conda.io/en/latest/miniconda.html#linux-installers) and move to /tmp. /tmp is a good directory to download ephemeral items, like the miniconda bash script, which you won’t need after running it.
 
 You can now verify the data integrity of the installer with cryptographic hash verification through the SHA-256 checksum: `sha256sum miniconda.sh`
