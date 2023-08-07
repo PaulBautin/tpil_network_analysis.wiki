@@ -12,3 +12,5 @@ Schiavi, S., Ocampo-Pineda, M., Barakovic, M., Petit, L., Descoteaux, M., Thiran
 # Distance-dependent filter
 
 # Scilpy filters
+
+It is a filter that only keeps edges that have at least 1 streamline for at least 90% of the population. It then only keeps edges that have at least 20 mm of average streamline length in 90% of the population.
