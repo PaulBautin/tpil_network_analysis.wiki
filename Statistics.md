@@ -2,6 +2,10 @@
 
 # Network Based Statistics (NBS)
 
+Network-based statistics (NBS) is a statistical method used in neuroimaging to analyze brain connectivity and identify significant differences in brain networks between different groups or conditions. The goal is to identify specific connections or brain regions that show significant differences between the groups or conditions. The NBS approach involves the application of a statistical threshold to the connectivity data to identify connections or edges that are significantly different. It groups significant connections into clusters, which provides a more meaningful and interpretable analysis of brain networks (this approach helps reduce the number of statistical tests and improves sensitivity to detect meaningful differences in brain networks). To control for multiple comparisons and false positives, permutation testing is used to determine the significance of observed differences.
+
+Serin, E., Zalesky, A., Matory, A., Walter, H., & Kruschwitz, J. D. (2021). NBS-Predict: A prediction-based extension of the network-based statistic. NeuroImage, 244, 118625. https://doi.org/10.1016/j.neuroimage.2021.118625
+
 # NBS-Predict
 
 # Z-Score
