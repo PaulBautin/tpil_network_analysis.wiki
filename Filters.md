@@ -4,6 +4,9 @@ Filtering is an important part of tractography analysis. Indeed, due to sensitiv
 
 # COMMIT2
 
+It is a procedure to correct for streamline redundancy. For example, a tract with one important streamline that has a considerable length will be attributed the same weight than another tract with many redundant streamlines of lesser length. Important and reliable connections are no longer based on the number of streamline counts, but rather on their capacity to explain the signal. Therefore, a tract with small COMMIT2 weight won't have much to explain the signal (few important streamlines, short length) and will generally be considered less reliable to represent the actual anatomical tracts, whereas a tract with a big COMMIT2 weight explains much of the signal in the form of numerous, important and lengthy streamlines (indicating that it is a trusted tract). 
+
+
 # Distance-dependent filter
 
 # Scilpy filters
